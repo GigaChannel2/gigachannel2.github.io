@@ -30,6 +30,13 @@
         new Audio("sfx/ayam.mp3").play();
     });
 
+    backshadow.addEventListener("click", (e)=>{
+        e.preventDefault();
+        if (isMenu) {
+            close_menu();
+        }
+    });
+
     function open_menu() {
         if (!isMenu) {
             isMenu = true;
