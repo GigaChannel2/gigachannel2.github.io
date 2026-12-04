@@ -98,3 +98,9 @@
     pointer-events: all;
     user-select: none;
 }
+
+@media (min-width: 900px) {
+    #sidemenu {
+        left: -700px;
+    }
+}

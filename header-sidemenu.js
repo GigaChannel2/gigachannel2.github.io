@@ -89,11 +89,11 @@ function randomString(length = 8) {
 }
 
 function eggy() {
-    if (debug) {
-        egg = 1;
-    } else {
+    // if (debug) {
+        // egg = 1;
+    // } else {
         egg = Math.floor(Math.random() * 50);
-    }
+    // }
     // egg = 1;
 
     let eggframe = document.getElementById("eggframe");
