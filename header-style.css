@@ -21,7 +21,7 @@ body {
     justify-content: space-between;
     position: fixed;
     z-index: 15;
-    box-shadow: 0 5px 0px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.4);
     padding: 20px;
     align-items: center;
     /* gap: 150px; */
@@ -42,6 +42,7 @@ body {
     /* align-self: center; */
     width: fit-content;
     margin-left: 20px;
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.678);
 }
 
 #main-header #logo img {
